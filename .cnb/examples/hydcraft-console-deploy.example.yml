@@ -14,5 +14,5 @@ BACKEND_DEPLOY_SSH_PRIVATE_KEY: |-
   -----BEGIN OPENSSH PRIVATE KEY-----
   replace-with-your-private-key
   -----END OPENSSH PRIVATE KEY-----
-BACKEND_REMOTE_DEPLOY_PATH: /www/wwwroot/hydcraft-console
-BACKEND_PM2_APP_NAME: hydcraft-console
+
+# /opt/deploy manages the registered project path and runtime on the host.
